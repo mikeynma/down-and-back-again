@@ -157,3 +157,6 @@ main > section { padding: 72px 0 0; }
 .hubbar a { display: inline-block; padding: 10px 0; color: var(--muted); text-decoration: none; }
 .hubbar a:hover { color: var(--fg); text-decoration: underline; }
 @media print { .hubbar { display: none; } }
+pre.code { margin: 14px 0; padding: 16px; overflow-x: auto; background: #18181b; border: 1px solid var(--border); border-radius: 6px; font: 0.82rem/1.55 var(--mono); tab-size: 8; }
+pre.code code { font: inherit; background: none; border: 0; padding: 0; color: #e8e6f2; }
+.card p + p { margin-top: 12px; }
